@@ -17,7 +17,7 @@ Requirements
 |:-------|:-----------|:-----|
 | [mise](https://mise.jdx.dev/) | - | Node と pnpm のバージョン管理 |
 | Node.js | 24.18.0 | `mise.toml` で固定 |
-| pnpm | 11.15.0 | `mise.toml` と `packageManager` で固定 |
+| pnpm | 11.29.0 | `mise.toml` と `packageManager` で固定 |
 
 Node 25 以降では `md-to-pdf` が依存する `yargs@17` が `require(ESM)` の挙動変更で動作しないため、LTS の 24 系に固定しています。
 
